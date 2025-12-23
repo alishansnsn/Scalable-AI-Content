@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0B0F19; /* Deep glossy dark */
+  --foreground: #F8FAFC;
+  --accent: #10B981; /* Emerald */
+  --accent-glow: rgba(16, 185, 129, 0.4);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-bg: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  .neon-text {
+    text-shadow: 0 0 10px var(--accent-glow);
+  }
+}
